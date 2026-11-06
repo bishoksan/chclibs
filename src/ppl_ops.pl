@@ -30,7 +30,12 @@
 
 %! \title Constraint relations using PPL
 
+:- include(chclibs(chclibs_config_auto)). % (has_ciao_ppl, has_ciao_yices)
+:- if(defined(has_ciao_ppl)).
 :- use_module(library(ppl)).
+:- else.
+:- use_module(chclibs(ppl_stub)).
+:- endif.
 
 getConstraint(H,Cs0) :-
     ppl_Polyhedron_get_minimized_constraints(H,Cs0).
