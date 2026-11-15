@@ -25,7 +25,7 @@
 :- use_module(library(write)).
 :- use_module(library(lists)).
 :- include(chclibs(chclibs_config_auto)). % (has_ciao_ppl, has_ciao_yices)
-:- if(defined(has_ciao_ppl)).
+:- if(has_ciao_ppl).
 :- use_module(library(ppl)).
 :- else.
 :- use_module(chclibs(ppl_stub)).
@@ -40,7 +40,7 @@
 :- use_module(ppl_ops).
 :- use_module(linearize).
 :- use_module(yices2_sat).
-:- if(defined(has_ciao_yices)).
+:- if(has_ciao_yices).
 :- use_module(ciao_yices(ciao_yices_2)).
 :- else.
 :- use_module(chclibs(yices_stub)).

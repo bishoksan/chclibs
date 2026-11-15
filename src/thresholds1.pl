@@ -16,7 +16,7 @@
 :- use_module(linearize).
 :- use_module(library(terms_vars)).
 :- include(chclibs(chclibs_config_auto)). % (has_ciao_ppl, has_ciao_yices)
-:- if(defined(has_ciao_ppl)).
+:- if(has_ciao_ppl).
 :- use_module(library(ppl)).
 :- else.
 :- use_module(chclibs(ppl_stub)).

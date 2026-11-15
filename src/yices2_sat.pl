@@ -20,7 +20,7 @@
 :- use_module(library(strings)).
 
 :- include(chclibs(chclibs_config_auto)). % (has_ciao_yices)
-:- if(defined(has_ciao_yices)).
+:- if(has_ciao_yices).
 :- use_module(ciao_yices(ciao_yices_2)).
 :- else.
 :- use_module(chclibs(yices_stub)).
